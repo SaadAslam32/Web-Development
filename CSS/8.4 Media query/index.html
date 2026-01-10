@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Document</title>
+  <style>
+    .container {
+      background-color: black;
+      display: inline-block;
+      width: 400px;
+      height: 400px;
+    }
+
+    @media (max-width:480px) and (min-width:319px) {
+      .container {
+        background-color: lightsalmon;
+      }
+    }
+
+    @media (max-width:1200px) and (min-width:481px) {
+      .container {
+        background-color: powderblue
+      }
+    }
+
+    @media (max-width:1600px) and (min-width:1201px) {
+      .container {
+        background-color: limegreen
+      }
+    }
+
+    @media (min-width:1601px) {
+      .container {
+        background-color: limegreen
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 
+TODO: Change the background color for each device
+[lightsalmon] Mobile Devices: 319px — 480px
+[powderblue] iPads and Tablets: 481px — 1200px
+[limegreen] Laptops: 1201px — 1600px
+[seagreen] Desktops: 1601px and more
+-->
+  <div class="container">
+    <h1>Media query</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea, sapiente! Adipisci, saepe vero illum amet,
+      perferendis totam dolor inventore debitis, nesciunt beatae esse consequuntur quo a! Facere qui veniam reiciendis!
+    </p>
+  </div>
+</body>
+
+</html>

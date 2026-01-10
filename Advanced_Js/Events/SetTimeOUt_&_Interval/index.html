@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div>
+    <div class="box" style="height: 100px; width: 100px; border-radius: 50%;" ></div>
+    <div class="timeout" style="height: 200px;width: 200px;background-color: black;"></div>
+    </div>
+</body>
+<script>
+    bulb=document.querySelector('.box');
+    //bulb should blink every second
+    //here what toggle is doing
+    //it is adding the class on and off
+    //if it is already on then it will remove the class on
+    //if it is already off then it will add the class on
+    //so it will toggle the class on and off
+    //and we are using setInterval to call this function every 500 milliseconds
+    bulb.style.backgroundColor='yellow';
+   const x= setInterval(()=>{
+      bulb.classList.toggle('on');
+     console.log(bulb.classList);
+      if(bulb.classList.contains('on')){
+        bulb.style.backgroundColor='yellow';
+      }else{
+        bulb.style.backgroundColor='white';
+      }
+    },500)
+
+   const s= setTimeout(() => {
+        document.querySelector('.timeout').style.backgroundColor='blue';
+        
+    }, 1000);
+
+    setTimeout(()=>
+    {
+        //after 3 seconds the timeout will be cleared
+        clearTimeout(s);
+        document.querySelector('.timeout').style.backgroundColor='red';
+        clearInterval(x);
+        document.querySelector('.box').style.backgroundColor='yellow';
+    },3000)
+</script>
+</html>

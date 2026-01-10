@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main
+        {
+            border: 10px solid gold;
+            display: inline-flex;
+            flex-direction: column;
+            color: white;
+            
+        }
+        
+        .main *
+        {
+            flex-basis: 120px;/*if the flex direction is set as column then the flex basis will set the height of the each element in the box
+            but if it is row they will set the width of each element in the box*/
+        }
+      .box1
+      {
+        background-color: red;
+       
+      }
+      .box2
+      {
+        background-color:orange;
+        
+      }
+      .box3
+      {
+        background-color: yellow;
+        
+      }
+      .box4
+      {
+        background-color:green;
+        
+      }
+      .box5
+      {
+        background-color:blue;
+        
+      }
+      .box6
+      {
+        background-color: indigo;
+        
+      }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <!--here the flex direction if set as only flex it will behave like block element and if the direction is set as flex-inline it will behave like an
+        inline line element and take the width needed to it and other elements can after it-->
+        <div class="box1"> Red</div>
+        <div class="box2">Orange</div>
+        <div class="box3">Yellow</div>
+        <div class="box4">Green</div>
+        <div class="box5">Blue</div>
+        <div class="box6">Indigo</div>
+    </div>
+</body>
+</html>

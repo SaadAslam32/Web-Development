@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="container">
+        <p class="note">Hello</p>
+        <ul>
+            <li>One</li>
+            <li>Two</li>
+            <li>Three</li>
+        </ul>
+    </div>
+    <script>
+        const mylist = document.querySelector('ul')
+
+  
+
+        let second = mylist.children[1]
+        second.remove()
+
+        let x = document.createElement('li')
+
+        x.innerHTML = 'Second is changed'
+        'Second is changes'
+        const reference = mylist.children[1]
+
+        mylist.insertBefore(x, reference)
+
+
+
+    </script>
+</body>
+
+</html>
+
+
+<!--Write JavaScript to:
+
+Select the <ul> element,
+
+Remove the second <li> element ("Two"),
+
+Replace it with a new <li> that says "Second (Updated)".-->

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello welcome to Screen</h1>
+    <div class="main">
+       <ul class="main1">
+        <li><img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw" height="200"></li>
+        <li><img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw" height="200"></li>
+        <li><img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw" height="200"></li>
+        <li><img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw" height="200"></li>
+        <li><img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw" height="200"></li>
+        <li><img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw" height="200"></li>
+       </ul>
+    </div>
+</body>
+<script>
+
+    //this will form bubble from downward to upward because third argument is false;
+    // const main=document.getElementsByClassName('main')[0];
+    // main.addEventListener('click',(e)=>console.log('hello from the first main'))
+    // const main1=document.getElementsByClassName('main1')[0];
+    // main1.addEventListener('click',(e)=>console.log('hello from the first main1'))
+    // const listitem=document.querySelectorAll('li')[0];
+    // listitem.addEventListener('click',(e)=>console.log('hello from the first listItem'))
+
+    //third true
+    //  const main=document.getElementsByClassName('main')[0];
+    // main.addEventListener('click',(e)=>console.log('hello from the first main'),true)
+    // const main1=document.getElementsByClassName('main1')[0];
+    // main1.addEventListener('click',(e)=>console.log('hello from the first main1'),true)
+    // const listitem=document.querySelectorAll('li')[0];
+    // listitem.addEventListener('click',(e)=>console.log('hello from the first listItem'),true)
+
+    const main=document.getElementsByClassName('main')[0];
+    main.addEventListener('click',(e)=>console.log('hello from the first main'))
+    const main1=document.getElementsByClassName('main1')[0];
+    main1.addEventListener('click',(e)=>
+    {console.log('hello from the first main1');
+    
+    })
+    const listitem=document.querySelectorAll('li')[0];
+    listitem.addEventListener('click',(e)=>{console.log('hello from the first listItem')
+    e.stopPropagation();
+})
+
+
+</script>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Travel Reservation Form</h1>
+
+    <h3>Denotes mandatory</h3>
+    <div>
+    <form action="post">
+        <div>
+        <label  for="name">Full name</label><br>
+        <input type="text" id="name" placeholder="FirstName LastName">
+        </div>
+        <br>
+        <div>
+            <label  for="email">Email Address</label><br>
+            <input type="text" id="email" placeholder="Email">
+        </div>
+        <br>
+        <div>
+            <label for="pack">Select Tour Packages</label>
+            <select name="packages" id="pac">
+                <option value="Lahore">Lahore</option>
+                <option value="Murree"> Muree </option>
+                <option value="Lahore">Goa</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="date">Arrival Date</label><br>
+            <input type="date" id="date">
+        </div>
+        <br>
+        <div>
+            <p>What would you want to avail?</p>
+            <label for="box2">Boarding</label>
+            <input type="checkbox" name="box" id="box1"><br>
+            <label for="box2">Fooding</label>
+            <input type="checkbox" name="box" id="box3"> <br>
+            <label for="box2">Sight Seeing</label>
+            <input type="checkbox" name="box" id="box3"> <br>
+        </div>
+        <br>
+        <div>
+        <p>Terms and conditions</p>
+        <input type="radio" id="agree" name="same">
+        <label for="agree">I agree</label>
+        <input type="radio" id="disagree" name="same">
+        <label for="disagree">I disagree</label>
+         </div>
+         <br>
+
+         <button type="button" id="submitButton">Complete Reservation</button>
+
+    </form>
+    </div>
+</body>
+</html>

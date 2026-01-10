@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Navigation Bar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 200vh; /* Makes the page scrollable */
+        }
+        .navbar {
+            position: sticky;
+            top: 0; /* Sticks to the top when scrolling */
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 18px;
+            z-index: 1000; /* Ensures it's above other content */
+        }
+        .content {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">Sticky Navigation Bar</div>
+
+    <div class="content">
+        <p>Scroll down to see the navbar sticking to the top.</p>
+        <p>More content...</p>
+        <p>Even more content...</p>
+        <p>Keep scrolling...</p>
+    </div>
+
+</body>
+</html>

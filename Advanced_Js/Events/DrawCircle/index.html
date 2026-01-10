@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+
+<script>
+
+
+    function drawcircle(x,y)
+    {
+        const circle=document.createElement('div');
+        circle.style.width='50px';
+        circle.style.height='50px';
+        circle.style.borderRadius='50%';
+        circle.style.backgroundColor='red';
+        circle.style.position='absolute';
+        circle.style.left=`${x-25}px`; // 25 is half of width
+        circle.style.top=`${y-125}px`; // 25 is half of height
+        document.body.appendChild(circle);
+    }
+    //this is to create the circle where the user click on window
+    document.addEventListener('click',(e)=>
+    {
+        const x=e.screenX;
+        const y=e.screenY;
+
+        console.log(x);
+        console.log(y);
+
+        drawcircle(x,y);
+    })
+</script>
+</html>

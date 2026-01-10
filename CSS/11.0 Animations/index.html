@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    .main {
+        background-color: azure;
+        width: 90vw;
+        height: 90vh;
+        border: 5px solid;
+        display: flex;
+    }
+
+    .ball {
+        background-color: brown;
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        align-self: flex-end;
+        animation: Saadkaanimation 2s infinite , forward 7s infinite ;
+        animation-composition: add;
+    }
+
+    @keyframes Saadkaanimation 
+    {
+
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-70vh);
+        }
+    }
+    @keyframes forward 
+    {
+        0%,100%
+        {
+            transform:translateX(0);
+        }
+        50%
+        {
+            transform:translateX(80vw);
+        }
+    }
+</style>
+
+<body>
+    <div class="main">
+
+        <div class="ball">
+
+        </div>
+    </div>
+</body>
+
+</html>

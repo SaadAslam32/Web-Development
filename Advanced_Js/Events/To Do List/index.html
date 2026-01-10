@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1 style="text-align: center;">To Do List</h1>
+
+    <div class="main">
+        <input type="text" id="taskInput" placeholder="Add a new task">
+        <button id="addTaskButton">Add Task</button>
+    </div>
+
+    <hr>
+
+    <div id="tasksList">
+        <h3>My Tasks</h3>
+        <ul id="tasks"></ul>
+    </div>
+
+    <script>
+        let counter = 1;
+
+        // Add task to DOM
+        function addNewTask(text) {
+            const li = document.createElement('li');
+            const desc = document.createElement('p');
+
+            desc.innerHTML = text;
+            desc.style.display = 'inline';
+            desc.style.margin = '5px';
+            desc.classList.add('task-text');
+
+            // Toggle completed class on click
+            desc.addEventListener('click', () => {
+                desc.classList.toggle('completed');
+                saveToStorage(); // save status too
+            });
+
+            li.appendChild(desc);
+
+            const button = document.createElement('button');
+            button.setAttribute('id', counter++);
+            button.setAttribute('class', 'delete');
+            button.innerText = 'Delete';
+
+            li.appendChild(button);
+            document.getElementById('tasks').appendChild(li);
+        }
+
+        // Save all tasks to localStorage
+        function saveToStorage() {
+            const allTasks = [];
+            document.querySelectorAll('#tasks li').forEach(li => {
+                const taskText = li.querySelector('p').innerText;
+                const completed = li.querySelector('p').classList.contains('completed');
+                allTasks.push({ text: taskText, completed: completed });
+            });
+            localStorage.setItem('tasks', JSON.stringify(allTasks));
+        }
+
+        // Load tasks from localStorage
+        window.addEventListener('DOMContentLoaded', () => {
+            const stored = JSON.parse(localStorage.getItem('tasks') || "[]");
+            stored.forEach(task => {
+                addNewTask(task.text);
+                const lastP = document.querySelector('#tasks li:last-child p');
+                if (task.completed) {
+                    lastP.classList.add('completed');
+                }
+            });
+        });
+
+        // Handle task deletion
+        const tasks = document.getElementById('tasks');
+        tasks.addEventListener('click', (e) => {
+            const classtest = e.target.getAttribute('class');
+            if (classtest === 'delete') {
+                const task = e.target.parentElement;
+                task.remove();
+                saveToStorage();
+            }
+        });
+
+        // Add task from input
+        document.getElementById('addTaskButton').addEventListener('click', () => {
+            const input = document.getElementById('taskInput');
+            const taskText = input.value.trim();
+            if (taskText !== '') {
+                addNewTask(taskText);
+                input.value = '';
+                saveToStorage();
+            }
+        });
+    </script>
+</body>
+
+</html>

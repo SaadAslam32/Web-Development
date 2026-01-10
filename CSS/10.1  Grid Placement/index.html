@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container {
+
+            width: 60vw;
+            height: 80vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr 2fr;
+            grid-template-rows: 1fr 1fr;
+            column-gap: 20px;
+            
+            border: 2px solid;
+
+        }
+
+        .item {
+            background-color: blueviolet;
+            font-size: 5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cowboy {
+            grid-row: 1/2;
+
+            grid-column: 1/2;
+
+        
+        }
+
+        .astronaut {
+            grid-row: 1/2;
+
+            grid-column: 2/3;
+        }
+
+        .book {
+            grid-row: 1/2;
+
+            grid-column: 3/4;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item cowboy">🤠</div>
+        <div class="item astronaut">👨‍🚀</div>
+        <div class="item book">📖</div>
+    </div>
+</body>
+
+</html>

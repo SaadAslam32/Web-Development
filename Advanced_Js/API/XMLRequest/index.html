@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ 
+</body>
+<script>
+    const requestUrl = 'https://api.github.com/users/hiteshchoudhary'
+    const myrequest=new XMLHttpRequest();
+    myrequest.open('GET',requestUrl);
+    myrequest.responseType="json"
+    myrequest.send();
+
+    myrequest.onreadystatechange=()=>{
+    if(myrequest.readyState===4)
+    {
+        const data=myrequest.response;
+
+        const imgurl=data.avatar_url;
+        const name=data.name;
+        console.log(imgurl);
+
+        const div= document.createElement('div');
+        div.style.backgroundColor='grey';
+        const bodyelement=document.querySelector('body');
+        const img=document.createElement('img');
+        img.setAttribute('src',imgurl);
+        div.appendChild(img);
+        const nameElement=document.createElement('h1');
+        nameElement.style.color='white';
+        nameElement.style.textAlign='center';
+        nameElement.style.fontFamily='Arial, sans-serif';
+        nameElement.style.fontSize='24px';
+        nameElement.style.marginTop='10px';
+        nameElement.style.marginBottom='10px';
+        nameElement.innerText=name;
+        div.appendChild(nameElement);
+        bodyelement.appendChild(div);
+
+    }
+
+
+}
+</script>
+</html>

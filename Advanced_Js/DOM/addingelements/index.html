@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul class="main">Language
+        <li class="lan">Hindi</li>
+        <li class="lan">Urdu</li>
+        <li class="lan">Saraiki</li>
+      
+    </ul>
+
+    
+</body>
+<script>
+
+        
+    const x=  function(lname,parent)
+    {
+         const ele=document.createElement('li');
+         ele.className=parent.firstElementChild.className;
+         ele.innerText=lname
+
+         parent.appendChild(ele)
+    }
+
+    const par=document.querySelector('.main');
+    const lan="Pashto";
+    x(lan,par);
+
+    x("Arabic",par);
+</script>
+</html>

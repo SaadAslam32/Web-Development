@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //here we will learn about the keyboard events
+    document.addEventListener('keydown', (event) => {
+        console.log(`Key down: ${event.key}`);
+    });
+    document.addEventListener('keypress', (event) => {
+        console.log(`Key pressed: ${event.key}`);
+    });
+
+    //what is difference between keydown and keypress
+    // keydown is fired when the key is pressed down
+    // keypress is fired when the key is pressed and released
+    // keydown is fired for all keys
+    // keypress is fired for printable keys only
+    // keydown is fired for all keys including non-printable keys like shift, ctrl,
+</script>
+</html>
